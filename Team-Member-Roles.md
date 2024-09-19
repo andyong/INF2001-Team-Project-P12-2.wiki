@@ -8,6 +8,6 @@ Andy Ong Jian Yao: Full-Stack Developer
 
 Lam Yan Kang: Full-Stack Developer
 
-Lee Jin Heng: QA Engineer / UI & UX Designer
+Lee Jin Heng: QA Engineer
 
-Lim Wee Kean: QA Engineer / UI & UX Designer
+Lim Wee Kean: UI & UX Designer
